@@ -18,10 +18,7 @@
 **Replace with:** *yourprojectname*
 
 7. If you use custom post types, you need to copy over [post-type.php](https://raw.githubusercontent.com/digitoimistodude/air-light/master/inc/includes/post-type.php (right click here and select Save Link As...)) and [taxonomy.php (right click here and select Save Link As...)](https://raw.githubusercontent.com/digitoimistodude/air-light/master/inc/includes/taxonomy.php) since they are not allowed in WordPress Theme Directory thus not included in the cleaned up version of the theme.
-
-#### Optional for compiling styles and scripts (Please see this issue: [Improve the development and workflow on Local by Flywheel and alike with devpackages](https://github.com/digitoimistodude/air-light/issues/88) and [this support forum answer](https://wordpress.org/support/topic/many-problems-15/#post-14026724)):
-
-8. Get [devpackages](https://github.com/digitoimistodude/devpackages) and extract them to your **project root** folder.
-9. Edit all paths in [these files](https://github.com/digitoimistodude/devpackages/search?q=THEMENAME) based on your setup
-10. Run npm install on your **project root** folder from Terminal
+8. Get [devpackages](https://github.com/digitoimistodude/devpackages) and extract files to your **project root** folder without extra devpackages subfolder. Just copy over every file on your Project directory.
+9. Edit your theme folder name to [these files that contain THEMENAME](https://github.com/digitoimistodude/devpackages/search?q=THEMENAME) and project folder name to [these files that contain PROJECTNAME](https://github.com/digitoimistodude/devpackages/search?q=PROJECTNAME) based on your setup (please note also the content directory, for you it might be wp-content so you need to replace content with wp-content in [these files](https://github.com/digitoimistodude/devpackages/search?q=content) in your project folder accordingly.
+10. Run `npm install` on your **project root** folder from Terminal
 11. Activate theme on wp-admin, run `gulp` and start coding (or alternatively do changes and then run single tasks like `gulp styles` or `gulp js`)
