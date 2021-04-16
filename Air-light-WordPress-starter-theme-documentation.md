@@ -1,0 +1,1 @@
+This documentation covers the usage instructions for Air-light starter theme.
