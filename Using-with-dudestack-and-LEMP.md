@@ -1,4 +1,4 @@
-### Using Air-light with our WordPress stack and development environment
+## Using Air-light with our WordPress stack and development environment
 
 This is an option we at here [Dude agency](https://github.com/digitoimistodude) use.
 
