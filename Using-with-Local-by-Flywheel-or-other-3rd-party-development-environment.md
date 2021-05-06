@@ -23,6 +23,8 @@
 **Search**: Air-light<br>
 **Replace with:** *yourprojectname*
 
+### Development steps and custom post types (CPTs)
+
 7. If you use custom post types, you need to copy over [post-type.php](https://raw.githubusercontent.com/digitoimistodude/air-light/master/inc/includes/post-type.php (right click here and select Save Link As...)) and [taxonomy.php (right click here and select Save Link As...)](https://raw.githubusercontent.com/digitoimistodude/air-light/master/inc/includes/taxonomy.php) since they are not allowed in WordPress Theme Directory thus not included in the cleaned up version of the theme.
 8. Get [devpackages](https://github.com/digitoimistodude/devpackages) and extract files to your **project root** folder without extra devpackages subfolder. Just copy over every file on your Project directory.
 9. Edit your theme folder name to [these files that contain THEMENAME](https://github.com/digitoimistodude/devpackages/search?q=THEMENAME) and project folder name to [these files that contain PROJECTNAME](https://github.com/digitoimistodude/devpackages/search?q=PROJECTNAME) based on your setup (please note also the content directory, for you it might be wp-content so you need to replace content with wp-content in [these files](https://github.com/digitoimistodude/devpackages/search?q=content) in your project folder accordingly.
