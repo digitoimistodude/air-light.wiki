@@ -1,8 +1,14 @@
 ## Using Air-light with your own WordPress instance development environment like Docker, Local by Flywheel or MAMP
 
-**Please note:** If you use Air-light without dudestack ([Using with dudestack and LEMP](https://github.com/digitoimistodude/air-light/wiki/Using-with-dudestack-and-LEMP)) we recommend you use this theme by installing it from [WordPress Theme Directory](https://wordpress.org/themes/air-light/) instead of git cloning the development version from this repository. This is because this repository contains bunch of demo files and development packages that are only meant for developing Air-light _itself_, not developing a new theme based on Air-light. The differences are explained in this issue: [Improve the development and workflow on Local by Flywheel and alike with devpackages](https://github.com/digitoimistodude/air-light/issues/88).
+**Please note:** If you use Air-light without our [dudestack](https://github.com/digitoimistodude/dudestack) (Documentation: [Using with dudestack and LEMP](https://github.com/digitoimistodude/air-light/wiki/Using-with-dudestack-and-LEMP)) we recommend you use this theme either by
 
-**If you want to set up this your own way**, install using the *traditional way* because we don't currently provide a cleanup or [_s-like](https://underscores.me/) theme generation script for other WP-stacks:
+1. Installing it from [WordPress Theme Directory](https://wordpress.org/themes/air-light/) and copy over [post-type.php](https://raw.githubusercontent.com/digitoimistodude/air-light/master/inc/includes/post-type.php (right click here and select Save Link As...)) and [taxonomy.php (right click here and select Save Link As...)](https://raw.githubusercontent.com/digitoimistodude/air-light/master/inc/includes/taxonomy.php) (they are not allowed in WordPress Theme Directory because they are "plugin content" thus not included in the cleaned up version of the theme)
+
+2. `git clone https://github.com/digitoimistodude/air-light.git` or download [a zip of this repository](https://github.com/digitoimistodude/air-light/archive/refs/heads/master.zip) to and unpack to desired location. This repository contains lots of dotfiles you need to remove so that hey won't interfere with your own (files that start with dot) and some development packages that are only meant for developing Air-light _itself_, not developing a new theme _based on Air-light_. The differences are explained in this issue: [Improve the development and workflow on Local by Flywheel and alike with devpackages](https://github.com/digitoimistodude/air-light/issues/88).
+
+**If you want to set up this your own way**, it's preferred to install this theme by using the *traditional way* (option 1) because we don't currently provide a cleanup or [_s-like](https://underscores.me/) theme generation script for other WP-stacks.
+
+### How to use - Recommended steps
 
 1. Get the cleaned up version of Air-light from [WordPress Theme Directory](https://wordpress.org/themes/air-light/), download zip by clicking the blue Download button
 2. Rename the theme folder from air-light to *yourprojectname* (your project name here all lowercase without spaces or special characters)
