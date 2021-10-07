@@ -11,3 +11,7 @@ Air-light can be used with [Windows LEMP](https://github.com/digitoimistodude/wi
 ## Laragon without dudestack
 
 1. Follow the steps introduced [here](https://github.com/digitoimistodude/air-light/wiki/Using-with-Local-by-Flywheel-or-other-3rd-party-development-environment)
+
+## Debuggers
+
+Please note that [debuggers for gulp and for your editor](https://github.com/digitoimistodude/air-light#debuggers) like phpcs **do not** work out of the box on Windows. For vscode you will need [vscode-windows-helpers](https://github.com/ronilaukkarinen/vscode-windows-helpers).
