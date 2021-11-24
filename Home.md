@@ -4,7 +4,7 @@ This Wiki covers the documentation and usage instructions for Air-light starter 
 
 ## Table of contents
 
-### 1. [Installing Air-light](#installing-air-light)
+### 1. Installing Air-light
 
 #### Options:
 
